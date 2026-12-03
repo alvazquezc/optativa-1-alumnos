@@ -33,6 +33,12 @@ El recorrido comienza con símbolos y cadenas, y termina con la construcción y 
 | 17 | Agente individual acotado | [Presentación](clases/17/Presentaci%C3%B3n.pdf) | [Notebook](clases/17/Laboratorio.ipynb) |
 | 18 | Demostración y defensa del asistente | [Presentación](clases/18/Presentaci%C3%B3n.pdf) | [Notebook](clases/18/Laboratorio.ipynb) |
 
+## Práctica guiada · Asistente práctico con evidencia
+
+Construye y prueba un asistente que consulta PDFs, cita sus fuentes y ejecuta comparaciones numéricas. La carpeta reúne la guía individual, la presentación, el ejecutable para Windows, el código inicial y los PDFs del caso QX-17.
+
+[Abrir los materiales de la práctica guiada](practica-final/asistente-practico/)
+
 ## Práctica final · Construye tu asistente de IA
 
 Empieza por una necesidad real (puede ser de tu tesis), decide qué hará tu asistente y cómo sabrás si funciona. Estos tres archivos te acompañan en el desarrollo:
